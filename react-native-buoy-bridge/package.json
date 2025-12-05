@@ -1,0 +1,27 @@
+{
+  "name": "react-native-buoy-bridge",
+  "version": "1.0.0",
+  "description": "Bridge to connect React Native Buoy metrics to BuoyDesktop macOS app",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "devtools",
+    "performance",
+    "metrics",
+    "buoy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.70.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
